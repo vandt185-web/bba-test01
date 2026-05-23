@@ -110,7 +110,7 @@ Note: có thể dùng split tách ngày tháng năm
 - **Thay thế chuỗi con bằng 1 chuỗi khác** -> hàm **replace** (thay thế cụm này bằng cụm khác)
 ```
 let text = "nay thứ 7";
-console.log(text.replace("thứ 7", "thứ năm");
+console.log(text.replace("thứ 7", "thứ năm"));
 //KQ:  "nay thứ năm"
 ```
 #### 5.2 Array utils
