@@ -26,7 +26,7 @@ if(powerUp == "mushroom"){
    effect = "Mario is invincible!";
 } else if(powerUp == "none"){
    effect = "Mario is nomal";
-} else if(powerUp = "Khác"){
+} else{
    effect = "Unknown power-up";
 }
 console.log(effect);
