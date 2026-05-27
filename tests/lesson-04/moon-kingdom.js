@@ -24,7 +24,7 @@ function createCharacters() {
    })
    );
    console.log(charactersPowerUp);
-   let possibleWinners = characters.filter(char =>
+   let possibleWinners = charactersPowerUp.filter(char =>
       char.health > 1000);
    console.log(possibleWinners);
 };
@@ -58,16 +58,16 @@ function printLeaderboard(
    players.sort((a, b) => b.score - a.score);// sắp xếp giảm dần theo score
    //In ra bảng xếp hạng
    players.forEach(function (item, index) {
-      if (index == 0) {
+      if (index === 0) {
          console.log(`🥇 ${index + 1}.${item.name} - ${item.score} pts`);
       }
-      if (index == 1) {
+      else if (index === 1) {
          console.log(`🥈 ${index + 1}.${item.name} - ${item.score} pts`);
       }
-      if (index == 2) {
+      else if (index === 2) {
          console.log(`🥉 ${index + 1}.${item.name} - ${item.score} pts`);
       }
-      if (index > 2) {
+      else {
          console.log(`  ${index + 1}.${item.name} - ${item.score} pts`);
       }
    })
